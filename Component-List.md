@@ -1,0 +1,1 @@
+[Google-sheet with hardware list, cost, details etc..](https://docs.google.com/spreadsheets/d/1ow9iLymCkhZKno6RisPmvWYlJGjUN23L0aQ2wuUQouA/edit?usp=sharing)
