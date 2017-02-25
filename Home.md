@@ -12,4 +12,5 @@ Welcome to the Air-Quality-Monitoring-CS-671- wiki!
 #### Sensors
 
 * PM 2.5 Sensor [ebay](http://www.ebay.in/itm/141971422852?aff_source=Sok-Goog)
+* Evaluation of the performance of the sensor : [research paper](https://www.ijirset.com/upload/2015/february/76_Evaluation.pdf)
 
