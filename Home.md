@@ -6,8 +6,10 @@ Welcome to the Air-Quality-Monitoring-CS-671- wiki!
 
 * Indiaspend, a company which works in this area. The data from their installed sensors can be viewed here :[Breathe](breathe.indiaspend.org/)
 
-* A project done in this area by IITB Student in association with UC Berkeley  
+* A project done in this area by IITB Student in association with UC Berkeley  )
 (Contact me in case you are interested in his report)
+
+* A company making similar stuff as our project : [Oizom instruments] (http://oizom.com/polludrone-air-quality-monitoring)
 
 #### Sensors
 
